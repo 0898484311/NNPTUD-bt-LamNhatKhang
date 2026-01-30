@@ -1,0 +1,169 @@
+/* Bảng: 1 dòng đen, 1 dòng trắng (zebra) */
+.product-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.product-table thead tr {
+  background: #333;
+  color: #fff;
+}
+
+.product-table th {
+  padding: 12px 10px;
+  text-align: left;
+  font-weight: 600;
+}
+
+.product-table tbody tr:nth-child(odd) {
+  background: #fff;
+}
+
+.product-table tbody tr:nth-child(even) {
+  background: #000;
+  color: #fff;
+}
+
+.product-table tbody tr:nth-child(even) .cell-desc {
+  color: #ddd;
+}
+
+.product-table td {
+  padding: 10px;
+  vertical-align: top;
+  border: 1px solid #444;
+}
+
+/* Hiển thị toàn bộ hình trong 1 ô */
+.cell-images {
+  min-width: 180px;
+}
+
+.cell-images img {
+  display: block;
+  width: 56px;
+  height: 56px;
+  object-fit: cover;
+  border-radius: 4px;
+  margin-bottom: 4px;
+  border: 1px solid #666;
+}
+
+.cell-images img:last-child {
+  margin-bottom: 0;
+}
+
+.cell-desc {
+  max-width: 280px;
+  line-height: 1.4;
+  word-break: break-word;
+}
+
+/* Toolbar */
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 16px;
+  padding: 12px;
+  background: #f5f5f5;
+  border-radius: 8px;
+}
+
+.toolbar label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.toolbar input[type="text"] {
+  padding: 8px 12px;
+  min-width: 200px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.toolbar select {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.sorts {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.sorts button {
+  padding: 8px 12px;
+  border: 1px solid #333;
+  background: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.sorts button.active {
+  background: #333;
+  color: #fff;
+}
+
+.sorts button:hover:not(.active) {
+  background: #eee;
+}
+
+/* Pagination */
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 16px;
+  padding: 12px;
+}
+
+.pagination button {
+  padding: 8px 16px;
+  border: 1px solid #333;
+  background: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.pagination button:hover:not(:disabled) {
+  background: #333;
+  color: #fff;
+}
+
+.pagination button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Layout */
+.app {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.app h1 {
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+.loading,
+.error {
+  padding: 24px;
+  text-align: center;
+}
+
+.error {
+  color: #c00;
+}
